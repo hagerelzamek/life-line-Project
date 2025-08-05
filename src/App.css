@@ -1,0 +1,14 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  width: 100%;
+}.App {
+  text-align: center;
+  /* background-image: url(../ASSETS/bg.png); داخل src */
+  background-size: cover;
+  background-position: center;/* Correct way */
+ 
+}
+
+
